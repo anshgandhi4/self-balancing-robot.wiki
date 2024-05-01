@@ -2,7 +2,7 @@
 ### By: Ansh Gandhi, Ansh Bhatti, Niranjan Deepak
 ### Georgia Institute of Technology
 ### ECE 4180
-![](docs/robot.jpg)
+![](https://github.com/anshgandhi4/self-balancing-robot/assets/21164702/c3b58cde-282d-4909-ba52-1630d632182f)
 
 ## Overview
 The purpose of this project is to design a robot with a two wheel base that can self-balance when oriented vertically. The robot should also be able to move around by obeying commands sent via Bluetooth.
@@ -27,22 +27,28 @@ This page outlines our robot creation process, including hardware/software walkt
 - Jumper Wires
 
 ## Chassis Design
+<img width="600" src="https://github.com/anshgandhi4/self-balancing-robot/assets/21164702/4546f7bb-edcf-469a-a62f-b7a26264045b">
+
 Final iteration of custom chassis design to house our electronics and motors
-![](docs/cad.png)
 
 ## Component Schematic
-![](docs/schematic.png)
+<img width="600" src="https://github.com/anshgandhi4/self-balancing-robot/assets/21164702/df1add84-4480-44cb-b0d4-c0cf0acb8b50">
+
 The mbed processes gyroscope and accelerometer measurements from the IMU and uses a PD + feedforward controller to compute appropriate motor commands. These commands are sent to the H-bridge, which sends power to drive the motors. The mbed and motors are given their own power supply to prevent motor current spikes from affecting power to the mbed.
 
 ## Robot Design Evolution
 ### Acrylic-Based Design w/ Horizontal Breadboard Orientation
-<img src="docs/acrylic.jpg" alt="drawing" style="width:400px;"/></img>
+
+<img width="600" src="https://github.com/anshgandhi4/self-balancing-robot/assets/21164702/d520692e-8c2a-4544-86dd-68a26dd33b35">
+
 ### Polycarbonate-Based Design w/ Vertical Breadboard Orientation
-<img src="docs/robot.jpg" alt="drawing" style="width:400px;"/></img>
+
+<img width="600" src="https://github.com/anshgandhi4/self-balancing-robot/assets/21164702/476792bb-448e-4f96-a233-a62d2b23f473">
 
 ## Pin Layouts
 ### H-Bridge:
-<img src="docs/hbridge.png" alt="drawing" style="width:200px;"/></img>
+<img width="200" src="https://github.com/anshgandhi4/self-balancing-robot/assets/21164702/21432043-520f-4a1e-8325-87e8f923a313">
+
 |H-Bridge Pins|mbed Pins|Motor Wires|
 |:-----------:|:-------:|:---------:|
 |VM|Battery Pack|-|
@@ -63,7 +69,8 @@ The mbed processes gyroscope and accelerometer measurements from the IMU and use
 |GND|GND|-|
 
 ### IMU:
-<img src="docs/imu.png" alt="drawing" style="width:200px;"/></img>
+<img width="200" src="https://github.com/anshgandhi4/self-balancing-robot/assets/21164702/8cb86346-ec45-4ba6-86ce-d9b6ac7d96e9">
+
 |IMU Pins|mbed Pins|
 |:-----------:|:-------:|
 |SCL|p28|
@@ -72,7 +79,8 @@ The mbed processes gyroscope and accelerometer measurements from the IMU and use
 |GND|GND|
 
 ### Bluetooth Module:
-<img src="docs/bluetooth.png" alt="drawing" style="width:200px;"/></img>
+<img width="200" src="https://github.com/anshgandhi4/self-balancing-robot/assets/21164702/368422cf-83d5-4627-ba66-c9d3d0291aa2">
+
 |BLE Pins|mbed Pins|
 |:-----------:|:-------:|
 |TXO|p13|
@@ -296,8 +304,9 @@ int main() {
 - Make control inputs more intuitive by using joystick instead of arrow keys
 
 ## Bloopers:
+<img width="600" src="https://github.com/anshgandhi4/self-balancing-robot/assets/21164702/5b7cdbb1-1fc0-4197-9d3f-c0d3d7e1a75a">
+
 Engineer performing robot surgery without an M.D. degree
-![](docs/blooper.jpg)
 
 ## Resources:
 Below are links to past projects we took inspiration from:
