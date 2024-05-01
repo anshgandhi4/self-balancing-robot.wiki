@@ -2,7 +2,7 @@
 ### By: Ansh Gandhi, Ansh Bhatti, Niranjan Deepak
 ### Georgia Institute of Technology
 ### ECE 4180
-![](https://github.com/anshgandhi4/self-balancing-robot/assets/21164702/c3b58cde-282d-4909-ba52-1630d632182f)
+<img width="600" src="https://github.com/anshgandhi4/self-balancing-robot/assets/21164702/c3b58cde-282d-4909-ba52-1630d632182f">
 
 ## Overview
 The purpose of this project is to design a robot with a two wheel base that can self-balance when oriented vertically. The robot should also be able to move around by obeying commands sent via Bluetooth.
